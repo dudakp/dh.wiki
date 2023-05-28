@@ -6,6 +6,4 @@ Multiple flows can be combined using **operators**.
 
 ## handler
 
-## flow
-
 ## operator
